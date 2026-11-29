@@ -16,7 +16,6 @@ I build hardware and software for drones, Android, and everyday problem-solving 
 ### Software
 - **Browser-mode scrcpy — coming soon 🚧**
   A modified scrcpy for Windows: the same screen-mirroring and phone control you know, with an extra option to open the phone screen in a **web browser window** instead of the usual desktop window — so a browser-based AI can control the phone through the browser. It will be published here publicly so anyone can use and install it.
-- **DRVCAM** — a virtual camera app for rooted Android phones: play any video as your phone camera in live apps.
 - **Android rooting & custom ROMs** — I work at **Droid Rooter**, helping customers with rooting, custom ROMs, and fixing Android problems.
 
 ## 🛠️ Skills & tools
@@ -31,7 +30,6 @@ I build hardware and software for drones, Android, and everyday problem-solving 
 |---|---|
 | 4-in-1 BLDC ESC | In progress — drone ESC hardware, Altium Designer |
 | LCR meter | Designed — hardware not built yet |
-| DRVCAM | Virtual camera app for rooted Android phones |
 | Browser-mode scrcpy | Coming soon — scrcpy with a browser-window mode for Windows |
 
 ## 📫 Find me
