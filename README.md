@@ -10,6 +10,7 @@ I build hardware and software for drones, Android, and everyday problem-solving 
   - Buck + LDO power tree, bootstrap gate-drive, TMR1 complementary PWM
   - Currently fixing the schematic review findings and replicating one finished PCB channel into four identical channels with Rooms.
 - **PCB design & fabrication** — schematic capture, layout, trace-width / copper-weight trade-offs, and getting boards made.
+- **Altimeter** — designed an altimeter (hardware not built yet).
 - **Power electronics** — BLDC motor drivers, gate drivers, buck converters, current sensing.
 
 ### Software
@@ -29,6 +30,7 @@ I build hardware and software for drones, Android, and everyday problem-solving 
 | Project | What it is |
 |---|---|
 | 4-in-1 BLDC ESC | In progress — drone ESC hardware, Altium Designer |
+| Altimeter | Designed — hardware not built yet |
 | Browser-mode scrcpy | Coming soon — scrcpy with a browser-window mode for Windows |
 
 ## 📫 Find me
