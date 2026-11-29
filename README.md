@@ -14,8 +14,8 @@ I build hardware and software for drones, Android, and everyday problem-solving 
 - **Power electronics** — BLDC motor drivers, gate drivers, buck converters, current sensing.
 
 ### Software
-- **Browser-mode scrcpy — coming soon 🚧**
-  A modified scrcpy for Windows: the same screen-mirroring and phone control you know, with an extra option to open the phone screen in a **web browser window** instead of the usual desktop window — so a browser-based AI can control the phone through the browser. It will be published here publicly so anyone can use and install it.
+- **[Browser-mode scrcpy](https://github.com/Mahbub-1018/scrcpy-browser)**
+  A modified scrcpy for Windows: the same screen-mirroring and phone control you know, with an extra option to open the phone screen in a **web browser window** instead of the usual desktop window — so a browser-based AI can control the phone through the browser. Published publicly so anyone can use and install it.
 - **Android rooting & custom ROMs** — I work at **Droid Rooter**, helping customers with rooting, custom ROMs, and fixing Android problems.
 
 ## 🛠️ Skills & tools
@@ -30,7 +30,7 @@ I build hardware and software for drones, Android, and everyday problem-solving 
 |---|---|
 | 4-in-1 BLDC ESC | In progress — drone ESC hardware, Altium Designer |
 | LCR meter | Designed — hardware not built yet |
-| Browser-mode scrcpy | Coming soon — scrcpy with a browser-window mode for Windows |
+| [Browser-mode scrcpy](https://github.com/Mahbub-1018/scrcpy-browser) | Published — scrcpy with a browser-window mode for Windows |
 
 ## 📫 Find me
 
