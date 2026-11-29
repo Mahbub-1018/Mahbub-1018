@@ -8,7 +8,7 @@ I build hardware and software for drones, Android, and everyday problem-solving 
 - **4-in-1 BLDC ESC for drones** — my current focus. Multi-channel design in **Altium Designer 26**: one MCU + gate driver per channel, plus a common power channel for all four.
   - Gate driver: FD6288Q · MCU: AT32F421K8U7 · Current sense: INA199A1
   - Buck + LDO power tree, bootstrap gate-drive, TMR1 complementary PWM
-  - Currently fixing the schematic review findings and replicating one finished PCB channel into four identical channels with Rooms.
+  - Next: fix the schematic review findings, then replicate one finished PCB channel into four identical channels with Rooms.
 - **PCB design & fabrication** — schematic capture, layout, trace-width / copper-weight trade-offs, and getting boards made.
 - **LCR meter** — designed an LCR meter (measures inductance, capacitance and resistance; hardware not built yet).
 - **Power electronics** — BLDC motor drivers, gate drivers, buck converters, current sensing.
@@ -21,9 +21,9 @@ I build hardware and software for drones, Android, and everyday problem-solving 
 
 ## 🛠️ Skills & tools
 
-- **Hardware:** Altium Designer, PCB layout, power electronics, BLDC / ESC design, soldering & bench testing
-- **Software:** Android, ADB / scrcpy, Python, JavaScript, HTML
-- **Android:** Rooting, custom ROMs, KernelSU / Magisk, temporary-root methods
+- **Hardware:** Altium Designer, PCB layout, power electronics, BLDC / ESC design
+- **Software:** Android, ADB / scrcpy, JavaScript, HTML
+- **Android:** Rooting, custom ROMs, KernelSU, temporary-root methods
 
 ## 📌 Projects
 
@@ -31,6 +31,7 @@ I build hardware and software for drones, Android, and everyday problem-solving 
 |---|---|
 | 4-in-1 BLDC ESC | In progress — drone ESC hardware, Altium Designer |
 | LCR meter | Designed — hardware not built yet |
+| DRVCAM | Virtual camera app for rooted Android phones |
 | Browser-mode scrcpy | Coming soon — scrcpy with a browser-window mode for Windows |
 
 ## 📫 Find me
